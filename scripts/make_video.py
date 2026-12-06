@@ -468,7 +468,7 @@ def mmss(sec):
 
 def youtube_text(issue, cfg, scenes):
     items = list(stories(issue))
-    title = f"Physical AI Weekly — {date_title(issue)}"
+    title = f"{date_title(issue)} — {issue['subject_hook']}"[:100]
     lines = [f"Physical AI Weekly — {issue['week_label']}", "Every story checked against its source.",
              f"Full issue: {cfg['site_url'].rstrip('/')}/issues/{issue['date']}/", "", "00:00 Intro"]
     for s, (_, it) in zip(scenes[1:-1], items):
