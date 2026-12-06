@@ -4,7 +4,7 @@
   "week_label": "Dec 1–6, 2026",
   "subject_hook": "XPENG puts a price on its IRON humanoid",
   "intro": "Ten verified stories from the first week of December: a humanoid price tag, four new papers, an Air Force humanoid trial, $330M in fresh funding and new Chinese export controls on legged robots.",
-  "youtube_id": null,
+  "youtube_id": "1P9SXHzhfJw",
   "sections": [
     {
       "key": "top",
@@ -17,7 +17,12 @@
           "source": "https://cnevpost.com/2026/12/03/xpeng-humanoid-robot-to-be-priced-over-usd-44740/",
           "outlet": "CnEVPost",
           "source_date": "2026-12-03",
-          "video": {"title": "XPENG prices IRON", "figure": "¥300,000+", "detail": "≈ $44,700 · public launch planned Q2 2027", "drawing": "humanoid"}
+          "video": {
+            "title": "XPENG prices IRON",
+            "figure": "¥300,000+",
+            "detail": "≈ $44,700 · public launch planned Q2 2027",
+            "drawing": "humanoid"
+          }
         }
       ]
     },
@@ -33,7 +38,12 @@
           "source": "https://arxiv.org/abs/2612.04926",
           "outlet": "arXiv",
           "source_date": "2026-12-03",
-          "video": {"title": "GRIPWorld", "figure": "", "detail": "Depth-guided robot world model, one pass", "drawing": "arm_cube"}
+          "video": {
+            "title": "GRIPWorld",
+            "figure": "",
+            "detail": "Depth-guided robot world model, one pass",
+            "drawing": "arm_cube"
+          }
         },
         {
           "headline": "EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands",
@@ -43,7 +53,12 @@
           "source": "https://arxiv.org/abs/2612.03948",
           "outlet": "arXiv",
           "source_date": "2026-12",
-          "video": {"title": "EMR retargeting", "figure": "8–600×", "detail": "faster than contact-aware baselines, one CPU thread", "drawing": "motion"}
+          "video": {
+            "title": "EMR retargeting",
+            "figure": "8–600×",
+            "detail": "faster than contact-aware baselines, one CPU thread",
+            "drawing": "motion"
+          }
         },
         {
           "headline": "AlignVLA: Action and Progress Alignment for Robust Vision-Language-Action Models",
@@ -53,7 +68,12 @@
           "source": "https://arxiv.org/abs/2612.01027",
           "outlet": "arXiv",
           "source_date": "2026-12-01",
-          "video": {"title": "AlignVLA", "figure": "", "detail": "Aligning actions with task progress for robust VLAs", "drawing": "cup"}
+          "video": {
+            "title": "AlignVLA",
+            "figure": "",
+            "detail": "Aligning actions with task progress for robust VLAs",
+            "drawing": "cup"
+          }
         },
         {
           "headline": "Can the General Public Teach Robots Using VLA Models?",
@@ -63,7 +83,12 @@
           "source": "https://arxiv.org/abs/2612.02385",
           "outlet": "arXiv",
           "source_date": "2026-12-01",
-          "video": {"title": "Can the public teach robots?", "figure": "", "detail": "User study of non-expert VLA data collection", "drawing": "interfaces"}
+          "video": {
+            "title": "Can the public teach robots?",
+            "figure": "",
+            "detail": "User study of non-expert VLA data collection",
+            "drawing": "interfaces"
+          }
         }
       ]
     },
@@ -77,7 +102,12 @@
           "source": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
           "outlet": "The Robot Report",
           "source_date": "2026-12",
-          "video": {"title": "Digit at Robins AFB", "figure": "18 months", "detail": "SBIR trial: humanoid + drones + robot dogs", "drawing": "aircraft"}
+          "video": {
+            "title": "Digit at Robins AFB",
+            "figure": "18 months",
+            "detail": "SBIR trial: humanoid + drones + robot dogs",
+            "drawing": "aircraft"
+          }
         }
       ]
     },
@@ -91,7 +121,12 @@
           "source": "https://www.watch.impress.co.jp/docs/news/2161216.html",
           "outlet": "Impress Watch",
           "source_date": "2026-12-01",
-          "video": {"title": "Qualcomm Japan Robotics Center", "figure": "", "detail": "Facility due by early 2027 in Tokyo", "drawing": "chip"}
+          "video": {
+            "title": "Qualcomm Japan Robotics Center",
+            "figure": "",
+            "detail": "Facility due by early 2027 in Tokyo",
+            "drawing": "chip"
+          }
         }
       ]
     },
@@ -110,7 +145,12 @@
           "source": "https://vcnewsdaily.com/terrafirma/venture-capital-funding/jpycblykqj",
           "outlet": "VC News Daily",
           "source_date": "2026-12",
-          "video": {"title": "TerraFirma Series B", "figure": "$290M", "detail": "Led by Felicis · $2.9B valuation", "drawing": "excavator"}
+          "video": {
+            "title": "TerraFirma Series B",
+            "figure": "$290M",
+            "detail": "Led by Felicis · $2.9B valuation",
+            "drawing": "excavator"
+          }
         },
         {
           "headline": "Sunrise Robotics raises $40M Series A",
@@ -118,7 +158,12 @@
           "source": "https://sifted.eu/articles/atomico-thomas-wolf-sunrise-robotics/",
           "outlet": "Sifted",
           "source_date": "2026-12",
-          "video": {"title": "Sunrise Robotics Series A", "figure": "$40M", "detail": "Led by Atomico · dual-arm factory cells", "drawing": "cell"}
+          "video": {
+            "title": "Sunrise Robotics Series A",
+            "figure": "$40M",
+            "detail": "Led by Atomico · dual-arm factory cells",
+            "drawing": "cell"
+          }
         }
       ]
     },
@@ -132,7 +177,12 @@
           "source": "https://en.people.cn/n3/2026/1201/c90000-20524730.html",
           "outlet": "People's Daily",
           "source_date": "2026-12-01",
-          "video": {"title": "China export controls", "figure": "Dec 29", "detail": "Licences for legged robots, joints, software", "drawing": "quadruped"}
+          "video": {
+            "title": "China export controls",
+            "figure": "Dec 29",
+            "detail": "Licences for legged robots, joints, software",
+            "drawing": "quadruped"
+          }
         }
       ]
     },
