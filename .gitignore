@@ -1,0 +1,8 @@
+.env
+recipients.txt
+secrets/
+out/
+_site/
+__pycache__/
+*.pyc
+physical-ai-weekly-handoff.md

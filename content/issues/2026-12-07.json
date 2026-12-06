@@ -1,0 +1,157 @@
+{
+  "number": 1,
+  "date": "2026-12-07",
+  "week_label": "Dec 1–6, 2026",
+  "subject_hook": "XPENG puts a price on its IRON humanoid",
+  "intro": "Ten verified stories from the first week of December: a humanoid price tag, four new papers, an Air Force humanoid trial, $330M in fresh funding and new Chinese export controls on legged robots.",
+  "youtube_id": null,
+  "sections": [
+    {
+      "key": "top",
+      "title": "Top story",
+      "items": [
+        {
+          "headline": "XPENG puts a price on its IRON humanoid",
+          "summary": "CEO He Xiaopeng said IRON will sell for more than 300,000 yuan (about $44,700) in China, with margins that could reach around 50%. A public launch is planned for Q2 2027.",
+          "why": "One of the first concrete consumer-facing price points for a full-size humanoid from a major automaker.",
+          "source": "https://cnevpost.com/2026/12/03/xpeng-humanoid-robot-to-be-priced-over-usd-44740/",
+          "outlet": "CnEVPost",
+          "source_date": "2026-12-03",
+          "video": {"title": "XPENG prices IRON", "figure": "¥300,000+", "detail": "≈ $44,700 · public launch planned Q2 2027", "drawing": "humanoid"}
+        }
+      ]
+    },
+    {
+      "key": "research",
+      "title": "Research papers",
+      "items": [
+        {
+          "headline": "GRIPWorld: Interaction-Aware Robot World Modeling with Single-Pass Geometric Guidance",
+          "authors": "Bin Han, Zhexin Zhang, Zhixin Wu, Yangyang Xu, Jun Yu",
+          "summary": "Adds an action-conditioned depth branch that guides robot video prediction in a single pass. The authors report better visual fidelity and interaction detail, and show the model is useful for policy evaluation and synthetic-data policy improvement.",
+          "why": "World models that get contact right are a cheaper way to test and train robot policies.",
+          "source": "https://arxiv.org/abs/2612.04926",
+          "outlet": "arXiv",
+          "source_date": "2026-12-03",
+          "video": {"title": "GRIPWorld", "figure": "", "detail": "Depth-guided robot world model, one pass", "drawing": "arm_cube"}
+        },
+        {
+          "headline": "EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands",
+          "authors": "Zuxing Lu et al.",
+          "summary": "Retargets human motion onto humanoids and dexterous hands 8–600× faster than contact-aware baselines on a single CPU thread, and cuts foot-penetration frames to zero.",
+          "why": "Fast, clean retargeting turns human video and mocap into usable robot training data.",
+          "source": "https://arxiv.org/abs/2612.03948",
+          "outlet": "arXiv",
+          "source_date": "2026-12",
+          "video": {"title": "EMR retargeting", "figure": "8–600×", "detail": "faster than contact-aware baselines, one CPU thread", "drawing": "motion"}
+        },
+        {
+          "headline": "AlignVLA: Action and Progress Alignment for Robust Vision-Language-Action Models",
+          "authors": "JunLin Cui et al.",
+          "summary": "Tackles the way VLA models collapse under perturbations by aligning predicted actions with task progress.",
+          "why": "Robustness to bumps and distractions is what separates lab demos from deployable policies.",
+          "source": "https://arxiv.org/abs/2612.01027",
+          "outlet": "arXiv",
+          "source_date": "2026-12-01",
+          "video": {"title": "AlignVLA", "figure": "", "detail": "Aligning actions with task progress for robust VLAs", "drawing": "cup"}
+        },
+        {
+          "headline": "Can the General Public Teach Robots Using VLA Models?",
+          "authors": "Weiwei Gu et al.",
+          "summary": "A user study of non-experts collecting VLA training data, comparing different data-collection interfaces.",
+          "why": "If ordinary people can supply good demonstrations, robot data collection can scale far beyond labs.",
+          "source": "https://arxiv.org/abs/2612.02385",
+          "outlet": "arXiv",
+          "source_date": "2026-12-01",
+          "video": {"title": "Can the public teach robots?", "figure": "", "detail": "User study of non-expert VLA data collection", "drawing": "interfaces"}
+        }
+      ]
+    },
+    {
+      "key": "robots",
+      "title": "Humanoids & robots",
+      "items": [
+        {
+          "headline": "Agility's Digit joins Air Force aircraft inspections",
+          "summary": "Asylon Robotics won a multi-million-dollar, 18-month SBIR award to add Digit to its drones and robot dogs at the Warner Robins Air Logistics Complex at Robins AFB, Georgia. It is a trial, not a fleet order.",
+          "source": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
+          "outlet": "The Robot Report",
+          "source_date": "2026-12",
+          "video": {"title": "Digit at Robins AFB", "figure": "18 months", "detail": "SBIR trial: humanoid + drones + robot dogs", "drawing": "aircraft"}
+        }
+      ]
+    },
+    {
+      "key": "infra",
+      "title": "Models, chips & infrastructure",
+      "items": [
+        {
+          "headline": "Qualcomm launches its Japan Robotics Center",
+          "summary": "An opening ceremony was held in Tokyo on Dec 1. The facility itself is due by early 2027, with two or three Tokyo sites under consideration.",
+          "source": "https://www.watch.impress.co.jp/docs/news/2161216.html",
+          "outlet": "Impress Watch",
+          "source_date": "2026-12-01",
+          "video": {"title": "Qualcomm Japan Robotics Center", "figure": "", "detail": "Facility due by early 2027 in Tokyo", "drawing": "chip"}
+        }
+      ]
+    },
+    {
+      "key": "opensource",
+      "title": "Open-source robots",
+      "items": []
+    },
+    {
+      "key": "money",
+      "title": "Money",
+      "items": [
+        {
+          "headline": "TerraFirma raises $290M Series B",
+          "summary": "Led by Felicis at a $2.9B valuation. TerraFirma builds remotely piloted robotic earthmoving equipment and has raised about $405M in total.",
+          "source": "https://vcnewsdaily.com/terrafirma/venture-capital-funding/jpycblykqj",
+          "outlet": "VC News Daily",
+          "source_date": "2026-12",
+          "video": {"title": "TerraFirma Series B", "figure": "$290M", "detail": "Led by Felicis · $2.9B valuation", "drawing": "excavator"}
+        },
+        {
+          "headline": "Sunrise Robotics raises $40M Series A",
+          "summary": "Led by Atomico. The Ljubljana-based startup builds AI-driven dual-arm robot cells for factories.",
+          "source": "https://sifted.eu/articles/atomico-thomas-wolf-sunrise-robotics/",
+          "outlet": "Sifted",
+          "source_date": "2026-12",
+          "video": {"title": "Sunrise Robotics Series A", "figure": "$40M", "detail": "Led by Atomico · dual-arm factory cells", "drawing": "cell"}
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "Policy & geopolitics",
+      "items": [
+        {
+          "headline": "China adds export controls on legged robots",
+          "summary": "From Dec 29, licences are required to export certain legged and wheel-legged robots, integrated joints, and related software and technology, under rules announced Nov 30 by MOFCOM and customs.",
+          "source": "https://en.people.cn/n3/2026/1201/c90000-20524730.html",
+          "outlet": "People's Daily",
+          "source_date": "2026-12-01",
+          "video": {"title": "China export controls", "figure": "Dec 29", "detail": "Licences for legged robots, joints, software", "drawing": "quadruped"}
+        }
+      ]
+    },
+    {
+      "key": "watch",
+      "title": "One to watch next week",
+      "items": []
+    }
+  ],
+  "build_pick": {
+    "name": "SO-101 robot arm",
+    "slug": "so-101",
+    "summary": "A 6-DOF 3D-printed arm sold as a leader + follower pair: you move the leader by hand and the follower copies it, recording data you can train an imitation-learning or VLA policy on with Hugging Face LeRobot.",
+    "cost": "~$230 in parts for a leader + follower pair (~$122 for one arm)",
+    "difficulty": "beginner",
+    "link": "https://huggingface.co/docs/lerobot/so101"
+  },
+  "dropped": [
+    "PitchBook \"$50.4B raised through September\" figure — the original article would not open."
+  ],
+  "pipeline": {}
+}

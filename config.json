@@ -1,0 +1,11 @@
+{
+  "site_name": "Physical AI Weekly",
+  "tagline": "A weekly, source-checked digest of physical AI, embodied AI and robotics.",
+  "site_url": "https://ryanqian-0724.github.io/physical-ai-weekly",
+  "base_path": "/physical-ai-weekly",
+  "github_repo": "ryanqian-0724/physical-ai-weekly",
+  "timezone": "Europe/Helsinki",
+  "email_from_name": "Physical AI Weekly",
+  "youtube_privacy": "public",
+  "youtube_category_id": "28"
+}
