@@ -76,8 +76,14 @@ def stories(issue):
             yield key, item
 
 
+def date_title(issue):
+    """Issue name, e.g. "Dec 7, 2026" (the issue's publication date)."""
+    d = date.fromisoformat(issue["date"])
+    return f"{d:%b} {d.day}, {d.year}"
+
+
 def subject(issue):
-    return f"Physical AI Digest — week of {issue['week_label']}: {issue['subject_hook']}"
+    return f"Physical AI Weekly — {date_title(issue)}"
 
 
 def validate(issue):

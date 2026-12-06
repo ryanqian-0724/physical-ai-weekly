@@ -17,7 +17,7 @@ from urllib.parse import urlparse
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
-from common import OUT, ROOT, load_config, load_issue, stories
+from common import OUT, ROOT, date_title, load_config, load_issue, stories
 
 W, H, FPS = 1920, 1080, 30
 GROUND, MAIN, INK, ACCENT = (14, 26, 43), (61, 214, 196), (234, 242, 248), (255, 138, 61)
@@ -468,7 +468,7 @@ def mmss(sec):
 
 def youtube_text(issue, cfg, scenes):
     items = list(stories(issue))
-    title = f"Physical AI Weekly — {issue['week_label']}: {issue['subject_hook']}"[:100]
+    title = f"Physical AI Weekly — {date_title(issue)}"
     lines = [f"Physical AI Weekly — {issue['week_label']}", "Every story checked against its source.",
              f"Full issue: {cfg['site_url'].rstrip('/')}/issues/{issue['date']}/", "", "00:00 Intro"]
     for s, (_, it) in zip(scenes[1:-1], items):

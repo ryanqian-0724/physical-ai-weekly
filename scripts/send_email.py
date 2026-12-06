@@ -15,7 +15,7 @@ from email.message import EmailMessage
 from email.utils import formataddr, make_msgid
 from html import escape
 
-from common import OUT, ROOT, SECTION_ORDER, SECTION_TITLES, load_config, load_env, load_issue, subject
+from common import OUT, ROOT, SECTION_ORDER, SECTION_TITLES, date_title, load_config, load_env, load_issue, subject
 
 NAVY, TEAL, INK, ACCENT, CARD = "#0E1A2B", "#3DD6C4", "#EAF2F8", "#FF8A3D", "#13233a"
 MONO = "Consolas,'JetBrains Mono',monospace"
@@ -36,7 +36,7 @@ def render_html(issue, cfg):
 
     rows.append(f'<p style="font:12px {MONO};letter-spacing:2px;color:{TEAL};margin:0">'
                 f'ISSUE #{issue["number"]} · WEEK OF {escape(issue["week_label"]).upper()}</p>')
-    rows.append(f'<h1 style="font:800 28px/1.2 {SANS};color:{INK};margin:10px 0">{escape(issue["subject_hook"])}</h1>')
+    rows.append(f'<h1 style="font:800 28px/1.2 {SANS};color:{INK};margin:10px 0">{escape(date_title(issue))}</h1>')
     if issue.get("intro"):
         p(escape(issue["intro"]), "color:#9fb3c6")
     links = [f'<a href="{url}" style="color:{TEAL}">Read on the website</a>']

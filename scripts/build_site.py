@@ -11,7 +11,7 @@ from email.utils import format_datetime
 from html import escape
 from urllib.parse import urlparse
 
-from common import CONTENT, ROOT, SECTION_ORDER, SECTION_TITLES, all_issues, load_config
+from common import CONTENT, ROOT, SECTION_ORDER, SECTION_TITLES, all_issues, date_title, load_config
 
 DIST = ROOT / "_site"
 cfg = load_config()
@@ -94,7 +94,7 @@ def video_block(issue):
 def render_issue_body(issue, heading_level_title=True):
     secs = {s["key"]: s for s in issue["sections"]}
     parts = [f'<p class="meta">ISSUE #{issue["number"]} · WEEK OF {escape(issue["week_label"]).upper()}</p>',
-             f'<h1>{escape(issue["subject_hook"])}</h1>']
+             f'<h1>{escape(date_title(issue))}</h1>']
     if issue.get("intro"):
         parts.append(f'<p class="lede">{escape(issue["intro"])}</p>')
     parts.append(video_block(issue))
@@ -214,7 +214,7 @@ def rss(issues):
         link = f"{SITE_URL}/issues/{i['date']}/"
         pub = format_datetime(datetime.combine(date.fromisoformat(i["date"]), datetime.min.time(),
                                                tzinfo=timezone.utc).replace(hour=6))
-        items.append(f"<item><title>{escape(i['subject_hook'])} — week of {escape(i['week_label'])}</title>"
+        items.append(f"<item><title>Physical AI Weekly — {escape(date_title(i))}</title>"
                      f"<link>{link}</link><guid>{link}</guid><pubDate>{pub}</pubDate>"
                      f"<description>{escape(i.get('intro', ''))}</description></item>")
     return (f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel>'
@@ -233,7 +233,7 @@ def main():
         sys.exit("no issues found")
 
     for i in issues:
-        title = f"{i['subject_hook']} — Physical AI Weekly, {i['week_label']}"
+        title = f"Physical AI Weekly — {date_title(i)}"
         write(f"issues/{i['date']}/index.html", page(title, render_issue_body(i), "issues", i.get("intro", "")))
 
     latest = issues[0]
@@ -241,10 +241,10 @@ def main():
             + f'<div class="cta"><a class="btn" href="{u("/issues/")}">All issues →</a>'
               f'<a class="btn alt" href="{u("/build/")}">Build your own robot →</a>'
               f'<a class="btn" href="{u("/rss.xml")}">RSS</a></div>')
-    write("index.html", page(f"Physical AI Weekly — {latest['week_label']}", home, "home", latest.get("intro", "")))
+    write("index.html", page(f"Physical AI Weekly — {date_title(latest)}", home, "home", latest.get("intro", "")))
 
-    lis = "".join(f'<li><p class="meta">ISSUE #{i["number"]} · {escape(i["week_label"]).upper()}</p>'
-                  f'<a href="{u("/issues/" + i["date"] + "/")}">{escape(i["subject_hook"])}</a>'
+    lis = "".join(f'<li><p class="meta">ISSUE #{i["number"]} · COVERS {escape(i["week_label"]).upper()}</p>'
+                  f'<a href="{u("/issues/" + i["date"] + "/")}">{escape(date_title(i))}</a>'
                   + (' <span class="pill">video</span>' if i.get("youtube_id") else "") + "</li>"
                   for i in issues)
     write("issues/index.html", page("Archive — Physical AI Weekly",
