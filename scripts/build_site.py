@@ -49,7 +49,7 @@ def page(title, body, active="", description=""):
 <main class="wrap">{body}</main>
 <footer><div class="wrap">
 <p>{escape(cfg['tagline'])} Every story is checked against its source; each item links to the page we verified.</p>
-<p class="mono"><a href="{u('/rss.xml')}">RSS</a> · New issue every Monday</p>
+<p class="mono"><a href="{u('/rss.xml')}">RSS</a> · <a href="{u('/privacy/')}">Privacy</a> · New issue every Monday</p>
 </div></footer>
 </body></html>"""
 
@@ -184,6 +184,30 @@ this site and a ~90-second video.</p>
 <p class="meta">Video robot drawings are generic illustrative sketches, not any company's real design.</p>"""
 
 
+PRIVACY = """<h1>Privacy</h1>
+<p class="lede">Physical AI Weekly is a personal, non-commercial project.</p>
+<article class="sheet">
+<h3>This website</h3>
+<p>The site is a set of static pages hosted on GitHub Pages. We don't use cookies, analytics or trackers and we
+don't collect personal data. GitHub may keep standard server logs; see GitHub's privacy statement. Embedded YouTube
+videos use the privacy-enhanced youtube-nocookie.com player and are covered by Google's privacy policy.</p>
+</article>
+<article class="sheet">
+<h3>The email digest</h3>
+<p>The weekly email goes only to people who asked the editor to be added. Addresses are kept privately by the editor,
+used only to send the digest, never shared or sold, and removed on request — reply "unsubscribe" to any issue.</p>
+</article>
+<article class="sheet">
+<h3>YouTube uploader (Google API)</h3>
+<p>Our "Physical AI Weekly" Google API app is used only by the editor to upload the weekly recap video to the
+project's own YouTube channel. It requests permission to upload videos and read that channel's basic information,
+and uses this data for nothing else. Access tokens are stored only on the editor's computer, never shared, and can
+be revoked at any time at myaccount.google.com/permissions. Its use of information received from Google APIs adheres
+to the Google API Services User Data Policy, including the Limited Use requirements.</p>
+</article>
+<p class="meta">Contact: reply to any issue of the email digest.</p>"""
+
+
 def rss(issues):
     items = []
     for i in issues[:20]:
@@ -229,6 +253,7 @@ def main():
     robots = json.loads((CONTENT / "build.json").read_text(encoding="utf-8"))
     write("build/index.html", build_page(robots))
     write("about/index.html", page("About — Physical AI Weekly", ABOUT.replace("RSSURL", u("/rss.xml")), "about"))
+    write("privacy/index.html", page("Privacy — Physical AI Weekly", PRIVACY, "about"))
     write("rss.xml", rss(issues))
     write("404.html", page("Not found — Physical AI Weekly",
                            f'<h1>Sheet not found</h1><p><a href="{u("/")}">Back to the latest issue →</a></p>'))
