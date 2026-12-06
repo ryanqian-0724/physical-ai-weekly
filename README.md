@@ -5,7 +5,7 @@ Every Monday a scheduled Claude task researches the week's physical AI and robot
 1. renders a ~90 s Blueprint-style video (`out/video-<date>.mp4`) with music and chapters,
 2. uploads it to YouTube and saves the video ID into the issue,
 3. rebuilds the website and pushes it to GitHub. GitHub Pages deploys it, and the page embeds the video,
-4. emails you and your friends a digest that links to the website and the video.
+4. (optional, currently off) emails a digest — set `"send_email": true` in `config.json` to turn it on.
 
 | Piece | File |
 |---|---|

@@ -67,8 +67,10 @@ def main():
         state["site_pushed"] = True
         save()
 
-    # 4. email
-    if flag("--no-email"):
+    # 4. email (off unless "send_email": true in config.json)
+    from common import load_config
+    if flag("--no-email") or not load_config().get("send_email", False):
+        print("email is turned off — the issue is on the website only")
         run(PY, "scripts/send_email.py", d, "--dry-run")
     elif flag("--test-email"):
         run(PY, "scripts/send_email.py", d, "--test")

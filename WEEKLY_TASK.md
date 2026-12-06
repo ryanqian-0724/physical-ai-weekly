@@ -27,9 +27,9 @@ Copy the shape of the most recent issue file exactly. Rules:
 
 ## 4. Ship
 Run: `python scripts/weekly.py <today>`
-It renders the video, uploads it to YouTube, rebuilds and pushes the website, waits for the deploy, then emails
-you + everyone in `recipients.txt`. Re-running is safe (finished steps are skipped).
-If a step fails, fix the cause and re-run; never send the email twice (the script guards this via `out/state-<date>.json`).
+It renders the video, uploads it to YouTube, rebuilds and pushes the website (the full issue goes on the site with the
+video embedded) and waits for the deploy. Email is turned off (`"send_email": false` in `config.json`) — don't send any.
+Re-running is safe (finished steps are skipped). If a step fails, fix the cause and re-run.
 
 ## 5. Report
-Finish with: issue URL, YouTube URL (or why it's missing), number of email recipients, and any dropped items.
+Finish with: issue URL, YouTube URL (or why it's missing), and any dropped items.

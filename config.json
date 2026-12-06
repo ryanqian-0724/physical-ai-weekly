@@ -5,6 +5,7 @@
   "base_path": "/physical-ai-weekly",
   "github_repo": "ryanqian-0724/physical-ai-weekly",
   "timezone": "Europe/Helsinki",
+  "send_email": false,
   "email_from_name": "Physical AI Weekly",
   "youtube_privacy": "public",
   "youtube_category_id": "28"
