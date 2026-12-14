@@ -4,7 +4,7 @@
   "week_label": "Dec 7–13, 2026",
   "subject_hook": "Mecka raises $126M for robot training data",
   "intro": "Verified stories from Dec 7–13: a $1.4B valuation for a robot-data startup, AMD buying a robotics simulation company, seven new papers on VLAs and humanoids, an image-model lab moving into robots, and a fresh cobot patent fight.",
-  "youtube_id": "ztfgsBaMGv4",
+  "youtube_id": "ntSE8D6qIsY",
   "sections": [
     {
       "key": "top",
@@ -82,7 +82,13 @@
           "why": "Fixing a deployed policy with a handful of demos and no retraining is cheap and practical.",
           "source": "https://arxiv.org/abs/2612.18383",
           "outlet": "arXiv",
-          "source_date": "2026-12-11"
+          "source_date": "2026-12-11",
+          "video": {
+            "title": "Residual Velocity Steering",
+            "figure": "9 → 22 of 30",
+            "detail": "Franka pick-and-place, no retraining, three demos",
+            "drawing": "cup"
+          }
         },
         {
           "headline": "LAXE: Learning a Unified Latent Action Space across Embodiments",
@@ -91,7 +97,13 @@
           "why": "One shared action space could let robots learn directly from human video.",
           "source": "https://arxiv.org/abs/2612.17745",
           "outlet": "arXiv",
-          "source_date": "2026-12-10"
+          "source_date": "2026-12-10",
+          "video": {
+            "title": "LAXE latent actions",
+            "figure": "",
+            "detail": "One action space for robots and human video",
+            "drawing": "motion"
+          }
         },
         {
           "headline": "A Generalist via Latent Actions for Real-World Robot Manipulation",
@@ -100,7 +112,13 @@
           "why": "Unlabeled video is plentiful; action-labeled robot data is not.",
           "source": "https://arxiv.org/abs/2612.18079",
           "outlet": "arXiv",
-          "source_date": "2026-12-11"
+          "source_date": "2026-12-11",
+          "video": {
+            "title": "GLA generalist VLA",
+            "figure": "14.1k hours",
+            "detail": "of video pretraining with latent actions",
+            "drawing": "graph"
+          }
         },
         {
           "headline": "BoCon: An Extremely Low-Cost Universal Robot Teleoperation Framework",
@@ -109,7 +127,13 @@
           "why": "Cheaper teleoperation means more people can collect demonstration data.",
           "source": "https://arxiv.org/abs/2612.17981",
           "outlet": "arXiv",
-          "source_date": "2026-12-11"
+          "source_date": "2026-12-11",
+          "video": {
+            "title": "BoCon teleoperation",
+            "figure": "",
+            "detail": "Gaming controllers drive robot arms · open-sourced",
+            "drawing": "interfaces"
+          }
         }
       ]
     },
@@ -173,7 +197,13 @@
           "summary": "Hugging Face's open robot-learning library shipped a point release on Dec 10 adding the Praxis-1 and NAT VLA policies. It also includes breaking changes: Trackio logging is now on by default and Reachy2 support was removed. Code is on GitHub.",
           "source": "https://github.com/huggingface/lerobot/releases/tag/v0.7.1",
           "outlet": "GitHub",
-          "source_date": "2026-12-10"
+          "source_date": "2026-12-10",
+          "video": {
+            "title": "LeRobot v0.7.1",
+            "figure": "",
+            "detail": "Adds Praxis-1 and NAT VLA policies",
+            "drawing": "stack"
+          }
         }
       ]
     },
@@ -212,7 +242,13 @@
           "summary": "Capri Ventures co-led the round for the Philadelphia maker of mostly agricultural mobile robots, which has more than 800 in its fleet. Burro plans to enter Europe in 2027.",
           "source": "https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/",
           "outlet": "The Robot Report",
-          "source_date": "2026-12-08"
+          "source_date": "2026-12-08",
+          "video": {
+            "title": "Burro Series C",
+            "figure": "$30M",
+            "detail": "Co-led by Capri Ventures · 800+ farm robots",
+            "drawing": "cell"
+          }
         }
       ]
     },

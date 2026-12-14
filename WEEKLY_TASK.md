@@ -22,7 +22,7 @@ Copy the shape of the most recent issue file exactly. Rules:
 - Each item: `headline, summary, source, outlet, source_date` (+ `why` for top/research, `authors` for papers).
 - Each item that should appear in the video gets `video: {title (≤ 5 words), figure (short number or ""), detail (≤ 9 words), drawing}`.
   `drawing` ∈ humanoid, arm_cube, motion, cup, interfaces, aircraft, chip, excavator, cell, quadruped, hand, document, graph, drone, stack.
-  Keep the video to ≤ 10 stories (≈ 90 s): give `video` only to the best 10.
+  Give `video` to every verified story: video length doesn't matter, include all the important news (owner's call, 2026-12-14).
 - Run `python scripts/common.py <today>` and fix every problem it prints.
 
 ## 4. Ship
