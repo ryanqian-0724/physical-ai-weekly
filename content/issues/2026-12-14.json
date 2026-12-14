@@ -3,8 +3,8 @@
   "date": "2026-12-14",
   "week_label": "Dec 7–13, 2026",
   "subject_hook": "Mecka raises $126M for robot training data",
-  "intro": "Verified stories from Dec 7–13: a $1.4B valuation for a robot-data startup, AMD buying a robotics simulation company, seven new papers on VLAs and humanoids, an image-model lab moving into robots, and a fresh cobot patent fight.",
-  "youtube_id": "ntSE8D6qIsY",
+  "intro": "Verified stories from Dec 7–13: a $1.4B valuation for a robot-data startup, AMD buying a robotics simulation company, 21 new papers on VLAs, touch, humanoids and benchmarks, an image-model lab moving into robots, and a fresh cobot patent fight.",
+  "youtube_id": "iFhiVskR0wk",
   "sections": [
     {
       "key": "top",
@@ -76,6 +76,96 @@
           }
         },
         {
+          "headline": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
+          "authors": "Hanyang Yu et al.",
+          "summary": "A world-action model that takes guidance from an outside vision-language model (what to do, which object, how to move) and turns it into actions, after pretraining on 6,500 hours of data. It reports 80.1% overall success on RoboTwin 2.0 while using over 96% fewer VLM tokens and up to 22× less time per episode than letting the VLM control the robot directly.",
+          "why": "Shows a cheap way to combine a big reasoning model with a fast action model.",
+          "source": "https://arxiv.org/abs/2612.15277",
+          "outlet": "arXiv",
+          "source_date": "2026-12-09",
+          "video": {
+            "title": "Steer-S1",
+            "figure": "80.1%",
+            "detail": "RoboTwin 2.0 success, 96% fewer VLM tokens",
+            "drawing": "arm_cube"
+          }
+        },
+        {
+          "headline": "CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids",
+          "authors": "Gaoxiang Zhao, Geng Chen, Lingjie Liu",
+          "summary": "Maps observations, actions and body descriptions into a shared format so one policy, trained through a differentiable world model, can drive humanoids it has never seen. On 16 unseen humanoids it reaches 94.4% zero-shot tracking success, against 69.9% for a body-conditioned baseline.",
+          "why": "One motion controller that works across humanoid models would save every maker from retraining.",
+          "source": "https://arxiv.org/abs/2612.17317",
+          "outlet": "arXiv",
+          "source_date": "2026-12-10",
+          "video": {
+            "title": "CanonMimic",
+            "figure": "94.4%",
+            "detail": "zero-shot tracking on 16 unseen humanoids",
+            "drawing": "humanoid"
+          }
+        },
+        {
+          "headline": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
+          "authors": "Moyang Liu et al.",
+          "summary": "Releases TouchAtlas, a vision-touch-language-action dataset of 32,081 trajectories over 105 tasks, and TouchCompass, a model that feeds tactile signals back into its action loop. In real-world tests it scores 73.75 on average, 23 points above the best baseline, and 79.75 with TouchAtlas pretraining.",
+          "why": "Touch is the sense most robot models still lack for contact-heavy work.",
+          "source": "https://arxiv.org/abs/2612.13532",
+          "outlet": "arXiv",
+          "source_date": "2026-12-08",
+          "video": {
+            "title": "Touch in the Loop",
+            "figure": "32,081",
+            "detail": "touch trajectories · +23 points on real tasks",
+            "drawing": "hand"
+          }
+        },
+        {
+          "headline": "Contact-Informed Visuomotor Interface: Learning Force-Vision Fusion in Image Space for Contact-Rich Manipulation",
+          "authors": "Chenxi Liu, Haorun Jia, Guoshai Yang, Feng Wang, Chenyu Liu",
+          "summary": "CIVI draws force and torque history into the camera image so existing visual policies can use contact information without redesign. It lifts π0 from 44.5% to 79.0% on a weight-sorting task and adds about 20 points on average across three real tasks.",
+          "why": "A drop-in way to give today's VLAs a sense of force.",
+          "source": "https://arxiv.org/abs/2612.13510",
+          "outlet": "arXiv",
+          "source_date": "2026-12-08",
+          "video": {
+            "title": "CIVI force-vision fusion",
+            "figure": "44.5% → 79%",
+            "detail": "π0 success on real weight sorting",
+            "drawing": "arm_cube"
+          }
+        },
+        {
+          "headline": "RobotDLSS: Sim-to-Real Rendering from Reference Images",
+          "authors": "Xinyu Zhang et al.",
+          "summary": "A one-step diffusion renderer that turns simulator frames into photorealistic, pixel-aligned images using a few real reference photos, at 14.5 frames per second on one H100. Policies including π0.5 trained only on its rendered simulation data transferred to real-robot manipulation and beat ray-tracing with texture augmentation.",
+          "why": "Photoreal simulation could cut the need for costly real-world robot data.",
+          "source": "https://arxiv.org/abs/2612.14021",
+          "outlet": "arXiv",
+          "source_date": "2026-12-08",
+          "video": {
+            "title": "RobotDLSS",
+            "figure": "14.5 FPS",
+            "detail": "sim-to-real rendering on one H100",
+            "drawing": "stack"
+          }
+        },
+        {
+          "headline": "LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze",
+          "authors": "Fan Yang et al.",
+          "summary": "Trains a single humanoid policy in one stage to walk, navigate and point its head, with no reference motions or teacher policy. In simulation it reaches 80.9% of goals on obstacle and maze terrain versus at most 20.2% for baselines; on a real robot it climbed stairs and reached goals over 20 m away.",
+          "why": "One policy for walking and finding the way simplifies humanoid software stacks.",
+          "source": "https://arxiv.org/abs/2612.15247",
+          "outlet": "arXiv",
+          "source_date": "2026-12-09",
+          "video": {
+            "title": "LoNG humanoid navigation",
+            "figure": "80.9%",
+            "detail": "goals reached vs 20.2% for baselines",
+            "drawing": "humanoid"
+          }
+        },
+        {
           "headline": "Residual Velocity Steering: Adapting Frozen Flow VLAs Beyond Demonstrations",
           "authors": "Xinghua Guo et al.",
           "summary": "A training-free method that records how a frozen flow policy's velocities differ from demonstration paths, then uses nearby demos to correct actions at run time. With three demos per task it reached 52.4% mean success across nine distribution shifts on LIBERO-90, and raised a real Franka pick-and-place from 9/30 to 22/30.",
@@ -133,6 +223,126 @@
             "figure": "",
             "detail": "Gaming controllers drive robot arms · open-sourced",
             "drawing": "interfaces"
+          }
+        },
+        {
+          "headline": "Gesture-in-the-Loop: Continuous and Compositional Human-Robot Interaction with Vision-Language-Action Policies",
+          "authors": "Deng Liang et al.",
+          "summary": "Lets people steer VLA policies mid-task with hand gestures and introduces GiL-Bench: 2,608 real-robot evaluation units across four VLA backbones. Two backbones with identical 82.3% grasp success differed by 28.3 points when redirected mid-reach; gesture switching succeeded 81.3–95.3% of the time.",
+          "why": "Fixed-goal benchmarks miss how well a robot copes when a person changes their mind.",
+          "source": "https://arxiv.org/abs/2612.17870",
+          "outlet": "arXiv",
+          "source_date": "2026-12-11",
+          "video": {
+            "title": "Gesture-in-the-Loop",
+            "figure": "2,608",
+            "detail": "real-robot tests of gesture-steered VLAs",
+            "drawing": "interfaces"
+          }
+        },
+        {
+          "headline": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+          "authors": "Daniel Zou et al.",
+          "summary": "A markerless 4D dataset of 43.6 hours of multi-view video showing 50 people handling 96 everyday objects, with automatic labels accurate to about a centimetre against marker-based capture. The authors retarget it to a humanoid and train simulated loco-manipulation policies that succeed on every object.",
+          "why": "Large human-interaction datasets are raw material for teaching humanoids from people.",
+          "source": "https://arxiv.org/abs/2612.15683",
+          "outlet": "arXiv",
+          "source_date": "2026-12-09",
+          "video": {
+            "title": "FORM-HOI dataset",
+            "figure": "43.6 hours",
+            "detail": "of human-object video, 96 objects",
+            "drawing": "motion"
+          }
+        },
+        {
+          "headline": "PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding",
+          "authors": "Guoyang Xia et al.",
+          "summary": "A real-world VLA benchmark with an automated tray-based scene switcher that worked in all 180 swaps. Five VLA policies over 135 trials scored 19.91% to 64.44% normalized credit, and simulation scores correlated with real performance at r = 0.81, with some rank inversions.",
+          "why": "Reproducible physical tests show how far simulation scores can be trusted.",
+          "source": "https://arxiv.org/abs/2612.13404",
+          "outlet": "arXiv",
+          "source_date": "2026-12-08",
+          "video": {
+            "title": "PrototypeBench",
+            "figure": "r = 0.81",
+            "detail": "sim vs real correlation across five VLAs",
+            "drawing": "cell"
+          }
+        },
+        {
+          "headline": "RoboExam: A Shared-Task Benchmark for Robotic Components and Systems",
+          "authors": "Weimin Ouyang et al.",
+          "summary": "Tests VLM agents, action-conditioned world models and robot policies on the same 24 dual-arm tasks, with 2,400 training demos and 600 shared simulation cases. Agents and policies excelled on different tasks, and visual variation hurt all of them most.",
+          "why": "Comparing parts of the robot stack on one task set shows where each breaks.",
+          "source": "https://arxiv.org/abs/2612.15228",
+          "outlet": "arXiv",
+          "source_date": "2026-12-09",
+          "video": {
+            "title": "RoboExam",
+            "figure": "24 tasks",
+            "detail": "VLMs, world models and policies compared",
+            "drawing": "document"
+          }
+        },
+        {
+          "headline": "RobotArena∞ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring",
+          "authors": "Pang-Chi Lo et al.",
+          "summary": "Builds an interactive 3D digital twin from a single photo of a real scene and has a coding agent write programs that score task success from simulator state. Across 20 DROID scenes and six policies, these scores matched human judgment better than VLM-based judges.",
+          "why": "Scalable, repeatable evaluation without human raters.",
+          "source": "https://arxiv.org/abs/2612.15479",
+          "outlet": "arXiv",
+          "source_date": "2026-12-09",
+          "video": {
+            "title": "RobotArena∞ 360",
+            "figure": "20 scenes",
+            "detail": "digital twins from one photo, six policies",
+            "drawing": "graph"
+          }
+        },
+        {
+          "headline": "Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data",
+          "authors": "Xiaoquan Sun, Dongchen Zheng, Junyang Zheng, Xinyu Tong, Can Chen, Jiayu Chen",
+          "summary": "A world action model pretrained in two stages on about 6,100 hours from 14 datasets of first-person human video, robot data and simulation, with a memory module for long tasks. The authors report strong results on four simulation benchmarks and real robots.",
+          "why": "A recipe for mixing human and robot data at scale.",
+          "source": "https://arxiv.org/abs/2612.15177",
+          "outlet": "arXiv",
+          "source_date": "2026-12-09",
+          "video": {
+            "title": "Atom-0.5",
+            "figure": "6,100 hours",
+            "detail": "from 14 human and robot datasets",
+            "drawing": "graph"
+          }
+        },
+        {
+          "headline": "FoosBench: A Real-Robot Adversarial Benchmark",
+          "authors": "Adidev Jhunjhunwala et al.",
+          "summary": "A real foosball table with a robot on each side, an automatic referee and ball return, so it runs unattended. It ranks VLA policies by Elo from full games and tests language-commanded play.",
+          "why": "Fast, adversarial play is a much harder test than static pick-and-place.",
+          "source": "https://arxiv.org/abs/2612.15836",
+          "outlet": "arXiv",
+          "source_date": "2026-12-09",
+          "video": {
+            "title": "FoosBench",
+            "figure": "",
+            "detail": "Robots play foosball to rank VLAs by Elo",
+            "drawing": "arm_cube"
+          }
+        },
+        {
+          "headline": "σ-Shift: Rethinking Flow Initialization for One-Step Action Generation in World-Action Models",
+          "authors": "Lin Li et al.",
+          "summary": "A training-free add-on that lets flow-based world-action models generate actions in one step by starting from a structured guess of arm and gripper motion instead of pure noise. The authors report gains in effectiveness and speed in simulated and real manipulation, without giving headline numbers.",
+          "why": "Faster action generation with no retraining helps real-time control.",
+          "source": "https://arxiv.org/abs/2612.18007",
+          "outlet": "arXiv",
+          "source_date": "2026-12-11",
+          "video": {
+            "title": "σ-Shift",
+            "figure": "",
+            "detail": "One-step actions for world-action models",
+            "drawing": "motion"
           }
         }
       ]
