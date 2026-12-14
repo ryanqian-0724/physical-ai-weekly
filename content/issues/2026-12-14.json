@@ -1,0 +1,261 @@
+{
+  "number": 2,
+  "date": "2026-12-14",
+  "week_label": "Dec 7–13, 2026",
+  "subject_hook": "Mecka raises $126M for robot training data",
+  "intro": "Verified stories from Dec 7–13: a $1.4B valuation for a robot-data startup, AMD buying a robotics simulation company, seven new papers on VLAs and humanoids, an image-model lab moving into robots, and a fresh cobot patent fight.",
+  "youtube_id": "ztfgsBaMGv4",
+  "sections": [
+    {
+      "key": "top",
+      "title": "Top story",
+      "items": [
+        {
+          "headline": "Mecka raises $126M at a $1.4B valuation for robot training data",
+          "summary": "The startup, which sells first-person (egocentric) video to AI labs building robot models, closed a $126M Series C led by Lightspeed Ventures, about two months after a $60M Series B led by Sequoia. Mecka says it recently passed $100M in annualized run-rate revenue.",
+          "why": "Investors are now pricing robot training data as its own business, not just a cost inside robot companies.",
+          "source": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+          "outlet": "TechCrunch",
+          "source_date": "2026-12-08",
+          "video": {
+            "title": "Mecka raises Series C",
+            "figure": "$126M",
+            "detail": "Led by Lightspeed · $1.4B valuation",
+            "drawing": "graph"
+          }
+        }
+      ]
+    },
+    {
+      "key": "research",
+      "title": "Research papers",
+      "items": [
+        {
+          "headline": "Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration",
+          "authors": "Sheng Yin et al.",
+          "summary": "Trains on the geometry a demonstration achieves (head, root and wrist poses plus fingertip positions) instead of hardware-specific actions, so demos from different setups can be pooled. On three Unitree G1 tasks, adding human demos and a second teleoperation source lifted mean success from 53.3% to 83.3%, and from 8.3% to 61.7% on unseen objects.",
+          "why": "Pooling mocap, teleop and public datasets is one route around the humanoid data shortage.",
+          "source": "https://arxiv.org/abs/2612.18396",
+          "outlet": "arXiv",
+          "source_date": "2026-12-11",
+          "video": {
+            "title": "Σ-0 humanoid learning",
+            "figure": "53% → 83%",
+            "detail": "Success after pooling demos from many sources",
+            "drawing": "humanoid"
+          }
+        },
+        {
+          "headline": "NetVLA: Networked Vision-Language-Action Models for Coordinated Multi-Robot Manipulation",
+          "authors": "Jiahe Cao, Qiang Liu",
+          "summary": "Moves team-level reasoning over a shared 3D scene to an edge server while each robot produces its own action chunks locally. On the RoboFactory benchmark with two to four robots it reaches 80.9% mean success, 17.7 points above pi0.5.",
+          "why": "Most VLA work stops at one robot; factories need several working together.",
+          "source": "https://arxiv.org/abs/2612.17748",
+          "outlet": "arXiv",
+          "source_date": "2026-12-10",
+          "video": {
+            "title": "NetVLA",
+            "figure": "80.9%",
+            "detail": "Multi-robot success, +17.7 points over pi0.5",
+            "drawing": "stack"
+          }
+        },
+        {
+          "headline": "Man in the Middle of the Robot: Action-in-Transit Attacks on Chunked Remote Vision-Language-Action Inference",
+          "authors": "Yichiet Aun, Yu Liang Lai, Juan Meng, Shengbang Zhou, Fan Li, Jing Jie Tan",
+          "summary": "Tests five network attacks (delay, holding, replay, bounded modification, dropping) on VLAs that receive action chunks from a remote server, using SmolVLA and pi0 in LIBERO. A persistent bias cut SmolVLA success from 0.87 to 0.17, and a 500 ms per-chunk delay cut pi0 from 0.97 to 0.20; the on-robot detectors tested caught few attacks.",
+          "why": "As robots offload their models to the cloud, the network link becomes an attack surface.",
+          "source": "https://arxiv.org/abs/2612.17963",
+          "outlet": "arXiv",
+          "source_date": "2026-12-11",
+          "video": {
+            "title": "Attacks on remote VLAs",
+            "figure": "0.97 → 0.20",
+            "detail": "pi0 success under a 500 ms delay",
+            "drawing": "arm_cube"
+          }
+        },
+        {
+          "headline": "Residual Velocity Steering: Adapting Frozen Flow VLAs Beyond Demonstrations",
+          "authors": "Xinghua Guo et al.",
+          "summary": "A training-free method that records how a frozen flow policy's velocities differ from demonstration paths, then uses nearby demos to correct actions at run time. With three demos per task it reached 52.4% mean success across nine distribution shifts on LIBERO-90, and raised a real Franka pick-and-place from 9/30 to 22/30.",
+          "why": "Fixing a deployed policy with a handful of demos and no retraining is cheap and practical.",
+          "source": "https://arxiv.org/abs/2612.18383",
+          "outlet": "arXiv",
+          "source_date": "2026-12-11"
+        },
+        {
+          "headline": "LAXE: Learning a Unified Latent Action Space across Embodiments",
+          "authors": "Xinxuan Lu et al.",
+          "summary": "An encoder compresses video from any embodiment into latent actions, and a world action model decodes them back into video and robot-specific actions. The authors report the latents transfer across viewpoints, robots and even home hand videos, and that a latent policy beats the open-source state of the art on RoboLab-120.",
+          "why": "One shared action space could let robots learn directly from human video.",
+          "source": "https://arxiv.org/abs/2612.17745",
+          "outlet": "arXiv",
+          "source_date": "2026-12-10"
+        },
+        {
+          "headline": "A Generalist via Latent Actions for Real-World Robot Manipulation",
+          "authors": "Jung Min Lee et al.",
+          "summary": "GLA is a VLA pretrained on 14.1k hours of mixed video with latent-action supervision from a new model, MVP-LAM v2, and trained jointly on latent and robot actions. The authors report better out-of-distribution generalization and zero-shot gains on unseen tasks and scenes.",
+          "why": "Unlabeled video is plentiful; action-labeled robot data is not.",
+          "source": "https://arxiv.org/abs/2612.18079",
+          "outlet": "arXiv",
+          "source_date": "2026-12-11"
+        },
+        {
+          "headline": "BoCon: An Extremely Low-Cost Universal Robot Teleoperation Framework",
+          "authors": "Meilin Suo, Huanxu Lin, Jun Xie, Xiaoguang Ma, Fuhai Chen",
+          "summary": "Uses off-the-shelf gaming controllers plus kinematic modelling to teleoperate multi-joint arms, with an angle-alignment and speed-approximation control scheme. The authors say it works with nearly any manipulator or simulator and have open-sourced the hardware and code.",
+          "why": "Cheaper teleoperation means more people can collect demonstration data.",
+          "source": "https://arxiv.org/abs/2612.17981",
+          "outlet": "arXiv",
+          "source_date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "key": "robots",
+      "title": "Humanoids & robots",
+      "items": [
+        {
+          "headline": "Hai Robotics doubles contracted robots to 20,000 in three months",
+          "summary": "More than 20,000 HaiClimber warehouse robots were under contract worldwide by the end of November 2026, up from the 10,000 milestone announced in August. Six HaiPick Climb projects each involve more than 1,000 robots.",
+          "source": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
+          "outlet": "The Robot Report",
+          "source_date": "2026-12-10",
+          "video": {
+            "title": "Hai Robotics doubles",
+            "figure": "20,000+",
+            "detail": "HaiClimber robots contracted, end of November",
+            "drawing": "stack"
+          }
+        },
+        {
+          "headline": "Norinco shows an armoured humanoid at Airshow China",
+          "summary": "At the 16th Airshow China in Zhuhai, a prototype humanoid attributed to defence firm Norinco saluted visitors, ducked and crawled. A Norinco representative said it is not yet ready for the battlefield; one analyst cited expects limited combat-support roles in five to ten years.",
+          "source": "https://aljazeera.com/news/2026/12/11/china-shows-armed-humanoid-robots-are-these-the-soldiers-of-tomorrow",
+          "outlet": "Al Jazeera",
+          "source_date": "2026-12-11",
+          "video": {
+            "title": "Armoured humanoid shown",
+            "figure": "",
+            "detail": "Norinco prototype at Airshow China, not battle-ready",
+            "drawing": "humanoid"
+          }
+        }
+      ]
+    },
+    {
+      "key": "infra",
+      "title": "Models, chips & infrastructure",
+      "items": [
+        {
+          "headline": "AMD acquires robotics simulation company Robotec.ai",
+          "summary": "The Warsaw-based company builds simulation tooling that links digital twins, physics-based simulation and hardware-in-the-loop testing. AMD says the deal extends its physical AI push; terms were not disclosed.",
+          "source": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
+          "outlet": "AMD",
+          "source_date": "2026-12-07",
+          "video": {
+            "title": "AMD buys Robotec.ai",
+            "figure": "",
+            "detail": "Warsaw robotics simulation firm · terms undisclosed",
+            "drawing": "chip"
+          }
+        }
+      ]
+    },
+    {
+      "key": "opensource",
+      "title": "Open-source robots",
+      "items": [
+        {
+          "headline": "LeRobot v0.7.1 adds Praxis-1 and NAT policies",
+          "summary": "Hugging Face's open robot-learning library shipped a point release on Dec 10 adding the Praxis-1 and NAT VLA policies. It also includes breaking changes: Trackio logging is now on by default and Reachy2 support was removed. Code is on GitHub.",
+          "source": "https://github.com/huggingface/lerobot/releases/tag/v0.7.1",
+          "outlet": "GitHub",
+          "source_date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "key": "money",
+      "title": "Money",
+      "items": [
+        {
+          "headline": "Black Forest Labs acquires mimic robotics",
+          "summary": "The maker of the FLUX image and video models is buying the Zurich startup, which builds video-action models, dexterous hands and wearable data-collection gear. Mimic's 60+ staff become Black Forest Labs Robotics; terms were not disclosed.",
+          "source": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
+          "outlet": "The Robot Report",
+          "source_date": "2026-12-10",
+          "video": {
+            "title": "Black Forest Labs buys mimic",
+            "figure": "",
+            "detail": "FLUX maker opens a Zurich robotics division",
+            "drawing": "hand"
+          }
+        },
+        {
+          "headline": "Slip Robotics raises $60M Series C",
+          "summary": "Led by Event Horizon Capital, bringing the Atlanta company's total to $105M. Slip sells truck-loading and heavy material-movement robots as a service and says they have moved over 1.7 billion pounds of freight since 2023.",
+          "source": "https://finance.yahoo.com/technology/articles/slip-robotics-raises-60-million-160100918.html",
+          "outlet": "Business Wire (via Yahoo Finance)",
+          "source_date": "2026-12-10",
+          "video": {
+            "title": "Slip Robotics Series C",
+            "figure": "$60M",
+            "detail": "Led by Event Horizon · $105M raised total",
+            "drawing": "cell"
+          }
+        },
+        {
+          "headline": "Burro closes $30M Series C",
+          "summary": "Capri Ventures co-led the round for the Philadelphia maker of mostly agricultural mobile robots, which has more than 800 in its fleet. Burro plans to enter Europe in 2027.",
+          "source": "https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/",
+          "outlet": "The Robot Report",
+          "source_date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "Policy & geopolitics",
+      "items": [
+        {
+          "headline": "Teradyne Robotics sues China's Dobot over cobot patents",
+          "summary": "Universal Robots' parent unit filed at the Unified Patent Court's Copenhagen division against Shenzhen Dobot, Dobot Europe and three distributors, citing two European patents on a programmable robot interface and a robot joint. It is Teradyne's second such case against a Chinese cobot maker this year, after JAKA in August.",
+          "source": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
+          "outlet": "The Robot Report",
+          "source_date": "2026-12-10",
+          "video": {
+            "title": "Teradyne sues Dobot",
+            "figure": "2 patents",
+            "detail": "Unified Patent Court, Copenhagen division",
+            "drawing": "document"
+          }
+        }
+      ]
+    },
+    {
+      "key": "watch",
+      "title": "One to watch next week",
+      "items": []
+    }
+  ],
+  "build_pick": {
+    "name": "Mini Pupper",
+    "slug": "mini-pupper",
+    "summary": "A small, kit-friendly quadruped that runs ROS on a Raspberry Pi, so you can learn SLAM, navigation and legged-robot basics on your desk.",
+    "cost": "~$800 if you buy parts individually",
+    "difficulty": "beginner",
+    "link": "https://github.com/mangdangroboticsclub/mini_pupper"
+  },
+  "dropped": [
+    "Fujitsu Kozuchi Physical OS V1.0 (Dec 9) — Fujitsu's press-release page returned an error; only a secondary summary was available.",
+    "Pudu's upgraded D9 humanoid at GITEX Global — only the newsroom headline could be read, not the article.",
+    "Honghu-2 2.05 m humanoid (Chengdu) — no primary or established source found.",
+    "1X home humanoid household trials in December — nothing on 1X's own site dated this week.",
+    "DIGITIMES: AgiBot leads 3Q26 humanoid shipments — paywalled, AgiBot's figures not visible, and publication date unclear (Dec 4 vs Dec 7).",
+    "One to watch next week — no robotics event with a confirmed Dec 14–20 date found on an official page."
+  ],
+  "pipeline": {}
+}
